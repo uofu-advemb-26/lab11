@@ -40,6 +40,8 @@
  * See http://www.freertos.org/a00110.html
  *----------------------------------------------------------*/
 
+#define CYW43_ENABLE_BLUETOOTH                  1
+ 
 /* Scheduler Related */
 #define configUSE_PREEMPTION                    1
 #define configUSE_TICKLESS_IDLE                 0
